@@ -7,8 +7,7 @@ function init() {
     const btnHb10 = document.getElementById("btnHb10");
     const btnFiltrado = document.getElementById("btnFiltrado");
     const tabla = document.getElementById("tabla");
-    const divProducciones = document.getElementById("producciones_en_curso");
-    //const datosTabla = JSON.parse(iconoTransferir.dataset.info);
+    const divProducciones = document.getElementById("producciones_en_curso");    
     
     localStorage.setItem("modo", "inicial");
 
